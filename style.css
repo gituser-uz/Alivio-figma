@@ -1,0 +1,301 @@
+.container {
+    width: 100%;
+    height: 100vh;
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url(./img/BG\ \(1\).png);
+    background-size: cover;
+    margin-top: 20px;
+}
+
+.nov {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+.card1 {
+    display: flex;
+    gap: 25px;
+}
+
+a {
+    text-decoration: none;
+    font-size: 15px;
+    color: black;
+    margin-top: 3px;
+    background: blueviolet solid 3px;
+}
+
+a:hover {
+    transform: translateY(05px);
+    color: blueviolet;
+}
+
+.card2 {
+    display: flex;
+    gap: 20px
+}
+
+
+.btn-1 {
+    font-family: Lato;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    text-align: center;
+    width: 100px;
+    height: 36px;
+    border: none;
+    background-color: #01996D;
+    color: white;
+    border-radius: 10px;
+}
+
+.btn-1:hover {
+    background-color: blueviolet;
+    color: white;
+}
+
+
+.parag-1 {
+    font-family: Georgia;
+    font-weight: 700;
+    font-size: 65px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #01996D;
+    margin-top: -550px;
+
+
+}
+
+.box {
+    margin-left: 50px;
+}
+
+.parag-2 {
+    font-family: Lato;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 157%;
+    letter-spacing: 0%;
+
+}
+
+
+
+.btn-2 {
+    font-family: Lato;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    text-align: center;
+    width: 200px;
+    height: 56px;
+    border: none;
+    background-color: #01996D;
+    color: white;
+    border-radius: 10px;
+}
+
+.btn-2:hover {
+    background-color: blueviolet;
+    color: white;
+}
+
+.box-2 {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 300px;
+}
+
+
+.parag-3 {
+    font-family: Georgia;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #01996D;
+}
+
+.parag-4 {
+    font-family: Lato;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    margin-top: 80px;
+
+}
+
+.parag-5 {
+    font-family: Lato;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 157%;
+    letter-spacing: 0%;
+    margin-left: 10px;
+}
+
+.box-3 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.parag-6 {
+    font-family: Georgia;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+
+.parag-7 {
+    font-family: Georgia;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+
+
+.parag-8 {
+    font-family: Georgia;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+
+.parag-9 {
+    font-family: Lato;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #424242;
+}
+
+.card-4 {
+    margin-top: 180px;
+}
+
+.card-3 {
+    margin-top: -60px;
+}
+
+
+.internal {
+display: flex;
+justify-content: space-around;
+margin-top: 100px;
+background-color: #245852;
+width: 1330px;
+height: 600px;
+}
+
+
+.card-8{
+    margin-top: 170px;
+}
+
+.card-7{
+margin-top: 100px;
+}
+
+.parag-10{
+    font-family: Georgia;
+font-weight: 700;
+font-size: 50px;
+line-height: 157%;
+letter-spacing: 0%;
+color: white;
+}
+
+.parag-11{
+    font-family: Lato;
+font-weight: 600;
+font-size: 25px;
+line-height: 157%;
+letter-spacing: 0%;
+color: white;
+}
+
+
+.btn-3{
+    font-family: Lato;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    text-align: center;
+    width: 200px;
+    height: 56px;
+    border: none;
+    background-color: #01996D;
+    color: white;
+    border-radius: 10px;
+}
+
+.btn-3:hover {
+    background-color: blueviolet;
+    color: white;
+}
+.invertar{
+    display: flex;
+    justify-content: space-around
+    ;
+  
+}
+
+.parag-12   {
+    font-family: Lato;
+font-weight: 600;
+font-size: 25px;
+line-height: 157%;
+letter-spacing: 0%;
+color: #424242  ;
+
+}
+
+.parag-13{
+    font-family: Georgia;
+font-weight: 700;
+font-size: 50px;
+line-height: 157%;
+letter-spacing: 0%;
+color: #01996D;
+}
+.parag-14{
+    font-family: Lato;
+font-weight: 400;
+font-size: 20px;
+line-height: 157%;
+letter-spacing: 0%;
+color: #000000;
+}
+
+.card-12{
+    margin-top: 80px;
+}
+
+
+
+
+
+
+
+
+
+
